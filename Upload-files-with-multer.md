@@ -1,10 +1,10 @@
-> Since v1.4.x, TsExpessDecorators support file uploading with Multer
-
 ***
 
 > Ts.ED v2.0: New wiki is available here https://romakita.github.io/ts-express-decorators
 
 ***
+
+> Since v1.4.x, TsExpessDecorators support file uploading with Multer
 
 
 ### Installation
