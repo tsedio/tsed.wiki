@@ -1,5 +1,11 @@
 Welcome to the TsExpressDecorators project wiki! 
 
+## v2 documentation
+
+New wiki here: https://romakita.github.io/ts-express-decorators
+
+## v1 documentation
+
 This wiki contains informations to developp your application with decorators, to create your own Controllers, Converters, Decorators, Middlewares and Services.
 * [Installation](https://github.com/Romakita/ts-express-decorators/wiki/Installation)
 * [Quick start](https://github.com/Romakita/ts-express-decorators/wiki/Quick-start)
