@@ -1,5 +1,12 @@
 [Home](https://github.com/Romakita/ts-express-decorators/wiki) > [ServerLoader](https://github.com/Romakita/ts-express-decorators/wiki/Class:-ServerLoader) > API
 
+***
+
+> Ts.ED v2.0: New wiki is available here https://romakita.github.io/ts-express-decorators
+
+***
+
+
 ### new ServerLoader()
 
 Create a new instance of [ServerLoader](https://github.com/Romakita/ts-express-decorators/wiki/Class:-ServerLoader). 
