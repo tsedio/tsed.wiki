@@ -1,5 +1,13 @@
 [Home](https://github.com/Romakita/ts-express-decorators/wiki) > [ServerLoader](https://github.com/Romakita/ts-express-decorators/wiki/Class:-ServerLoader) > Lifecycle Hooks
 
+
+***
+
+> Ts.ED v2.0: New wiki is available here https://romakita.github.io/ts-express-decorators
+
+***
+
+
 [ServerLoader](https://github.com/Romakita/ts-express-decorators/wiki/Class:-ServerLoader) calls lifecycle hook methods to let you intercept them. These hooks are as follows :
 
 Hook method | Description | 
