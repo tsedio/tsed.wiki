@@ -1,5 +1,12 @@
 [Home](https://github.com/Romakita/ts-express-decorators/wiki) > Services
 
+***
+
+> Ts.ED v2.0: New wiki is available here https://romakita.github.io/ts-express-decorators
+
+***
+
+
 > Since v1.1.0, TsExpessDecorators support the service injection (IOC). 
 
 The decorator `@Service()` declare a new service can be injected in other service or controller on there `constructor()`.
