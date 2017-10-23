@@ -1,5 +1,12 @@
 [Home](https://github.com/Romakita/ts-express-decorators/wiki) > [ServerLoader](https://github.com/Romakita/ts-express-decorators/wiki/Class:-ServerLoader) > Versioning Rest API
 
+***
+
+> Ts.ED v2.0: New wiki is available here https://romakita.github.io/ts-express-decorators
+
+***
+
+
 > This feature is available only for TsExpressDecorators v1.3.x on higher.
 
 ### With @ServerSettings decorator
