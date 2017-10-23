@@ -1,5 +1,12 @@
 [Home](https://github.com/Romakita/ts-express-decorators/wiki) > Throw HTTP Exceptions
 
+***
+
+> Ts.ED v2.0: New wiki is available here https://romakita.github.io/ts-express-decorators
+
+***
+
+
 You can use [ts-httpexceptions](https://github.com/Romakita/ts-httpexceptions) or similar module to throw an http exception.
 All exception will be intercepted by the [Global Errors Handler](https://github.com/Romakita/ts-express-decorators/wiki/Class:-ServerLoader#serverloaderonerrorerror-request-response-next-void) and are sent to the client browser.
 
