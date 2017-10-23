@@ -1,4 +1,10 @@
 [Home](https://github.com/Romakita/ts-express-decorators/wiki) > ServerLoader
+***
+
+> Ts.ED v2.0: New wiki is available here https://romakita.github.io/ts-express-decorators
+
+***
+
 
 > This documentation is available only for `TsExpressDecorators` v1.2.x on higher.
 
