@@ -1,5 +1,12 @@
 > Since v1.4.x, TsExpessDecorators support file uploading with Multer
 
+***
+
+> Ts.ED v2.0: New wiki is available here https://romakita.github.io/ts-express-decorators
+
+***
+
+
 ### Installation
 
 Before using the `@MultipartFile()` you must install [multer](https://github.com/expressjs/multer) module on your project:
