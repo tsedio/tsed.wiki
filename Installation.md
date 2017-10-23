@@ -1,5 +1,11 @@
 [Home](https://github.com/Romakita/ts-express-decorators/wiki) > Installation
 
+***
+
+> Ts.ED v2.0: New wiki is available here https://romakita.github.io/ts-express-decorators
+
+***
+
 You can get the latest release using npm:
 
 ```batch
