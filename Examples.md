@@ -1,5 +1,11 @@
 [Home](https://github.com/Romakita/ts-express-decorators/wiki) > Examples
 
+***
+
+> Ts.ED v2.0: New wiki is available here https://romakita.github.io/ts-express-decorators
+
+***
+
 Some examples are available along these links :
 
 **Projects examples for v1.4.0 and more**
