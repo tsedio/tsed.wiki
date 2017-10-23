@@ -1,4 +1,12 @@
 [Home](https://github.com/Romakita/ts-express-decorators/wiki) > Serve static files
+
+***
+
+> Ts.ED v2.0: New wiki is available here https://romakita.github.io/ts-express-decorators
+
+***
+
+
 > This feature is available since v1.4.x
 
 `@ServerSettings` let you to configure a list of static folders. 
