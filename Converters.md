@@ -1,5 +1,12 @@
 [Home](https://github.com/Romakita/ts-express-decorators/wiki) > Converters
 
+***
+
+> Ts.ED v2.0: New wiki is available here https://romakita.github.io/ts-express-decorators
+
+***
+
+
 > Since v1.3.0, TsExpessDecorators support the serialization/deserialization.
 
 The decorator `@JsonProperty` let you to customize serialization and deserialization property when `ts-express-decorators` send data as JSON.
