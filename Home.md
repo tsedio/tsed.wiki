@@ -1,8 +1,8 @@
 Welcome to the TsExpressDecorators project wiki! 
 
-## v2 documentation
+## v4 documentation
 
-New wiki here: https://romakita.github.io/ts-express-decorators
+New wiki here: http://tsed.io
 
 ## v1 documentation
 
