@@ -1,6 +1,6 @@
 ***
 
-> Ts.ED v2.0: New wiki is available here https://romakita.github.io/ts-express-decorators
+> Ts.ED v4.0: New wiki is available here http://tsed.io
 
 ***
 
