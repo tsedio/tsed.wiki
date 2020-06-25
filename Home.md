@@ -118,22 +118,16 @@ Now in our module we can get all classes which use the `@Protocol` decorator:
 
 ```typescript
 import {nameOf} from "@tsed/core";
-import {PlatformApplication, OnDestroy, OnInit} from "@tsed/common";
-import {Module, Injector, Inject, Constant} from "@tsed/di";
+import {OnDestroy, OnInit} from "@tsed/common";
+import {Module, InjectorService, Inject} from "@tsed/di";
 import {PROVIDER_TYPE_PROTOCOL} from "./registries";
 
 @Module({
-  imports: [] // prebuild MyService. Use this field to build services before the module.
+  imports: []
 })
 export class PassportModule implements OnInit, OnDestroy {
   @Inject()
-  app: PlatformApplication;
-  
-  @Constant("myConfig", {})
-  settings: any;
-
-  @Inject()
-  myService: MyService;
+  injector: InjectorService;
 
   async $onInit(): Promise<any> {
     console.log("Init")
