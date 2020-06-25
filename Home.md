@@ -15,7 +15,8 @@ Note: Decorators can be generated with the cli. Just run the cli inside your pac
 ### Module example
 
 ```typescript
-import {Configuration, PlatformApplication, OnDestroy, OnInit} from "@tsed/common";
+import {PlatformApplication, OnDestroy, OnInit} from "@tsed/common";
+import {Module, Inject, Constant} from "@tsed/di";
 import {MyService} from "./services/MyService";
 
 @Module({
